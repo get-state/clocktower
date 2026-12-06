@@ -1,6 +1,5 @@
-{ ... }:
 {
-  flake.modules.nixos.nftables = {
+  flake.modules.nixos.nftables = {...}: {
     networking.firewall.checkReversePath = "loose";
   };
 }

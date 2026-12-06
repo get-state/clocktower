@@ -3,8 +3,10 @@
   imports = [
     inputs.flake-parts.flakeModules.modules
     inputs.flake-parts.flakeModules.easyOverlay
+    inputs.flake-parts.flakeModules.debug
     # adds home-manager options to flake-parts
     inputs.home-manager.flakeModules.home-manager
+
   ];
 
   systems = [

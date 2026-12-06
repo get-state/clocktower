@@ -3,7 +3,6 @@
     { inputs, ... }:
     {
       imports = with inputs.self.modules.nixos; [
-        inputs.flake-parts.flakeModules.modules
         # System
         kernel
         boot
@@ -19,9 +18,10 @@
         virtualization
         wayland
 
-        #Other rvices
+        #Other services
         gpg
         nftables
+	tailscale
       ];
     };
 }

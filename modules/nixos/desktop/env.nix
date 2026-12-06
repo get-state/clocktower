@@ -48,6 +48,8 @@
 
     # Install steam.
     programs.steam.enable = true;
+    
+    programs.gamescope.enable = true;
 
     services.fwupd.enable = true;
   };
